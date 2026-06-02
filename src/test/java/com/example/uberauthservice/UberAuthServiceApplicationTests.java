@@ -9,5 +9,4 @@ class UberAuthServiceApplicationTests {
     @Test
     void contextLoads() {
     }
-
 }
